@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Film analysis visual</title><desc id="desc">Minimal cinematic illustration with a film strip and spotlight.</desc>
+<rect width="1200" height="760" fill="#e8e9e4"/>
+<text x="78" y="100" fill="#71834b" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">ANALYSIS NOTES / FILM</text>
+<path d="M385 205h430v330H385z" fill="#20221e" rx="6"/><g fill="#b8c88d"><rect x="410" y="230" width="42" height="22" rx="4"/><rect x="482" y="230" width="42" height="22" rx="4"/><rect x="554" y="230" width="42" height="22" rx="4"/><rect x="626" y="230" width="42" height="22" rx="4"/><rect x="698" y="230" width="42" height="22" rx="4"/><rect x="770" y="230" width="20" height="22" rx="4"/><rect x="410" y="488" width="42" height="22" rx="4"/><rect x="482" y="488" width="42" height="22" rx="4"/><rect x="554" y="488" width="42" height="22" rx="4"/><rect x="626" y="488" width="42" height="22" rx="4"/><rect x="698" y="488" width="42" height="22" rx="4"/><rect x="770" y="488" width="20" height="22" rx="4"/></g>
+<path d="M600 300l105 165H495z" fill="#71834b" opacity=".85"/><circle cx="600" cy="390" r="38" fill="#f5f5f0"/>
+<text x="600" y="625" text-anchor="middle" fill="#20221e" font-family="Arial,sans-serif" font-size="33" font-weight="700">LOOK CLOSER.</text>
+<text x="600" y="670" text-anchor="middle" fill="#77796f" font-family="Arial,sans-serif" font-size="18">Narrative · Character · Visual storytelling</text>
+</svg>

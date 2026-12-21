@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">EcoSortBin capstone illustration</title><desc id="desc">Abstract waste sorting bins and machine learning project title.</desc>
+<rect width="1200" height="760" fill="#e9ebdf"/>
+<text x="82" y="102" fill="#71834b" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">BANGKIT ACADEMY / CAPSTONE</text>
+<text x="82" y="178" fill="#20221e" font-family="Arial,sans-serif" font-size="66" font-weight="700">EcoSortBin</text>
+<text x="84" y="218" fill="#77796f" font-family="Arial,sans-serif" font-size="21">Machine learning for waste classification</text>
+<g transform="translate(250 320)">
+ <rect x="0" y="80" width="190" height="250" rx="22" fill="#71834b"/><rect x="-10" y="60" width="210" height="35" rx="12" fill="#52633a"/>
+ <rect x="255" y="80" width="190" height="250" rx="22" fill="#d0a96d"/><rect x="245" y="60" width="210" height="35" rx="12" fill="#b78a4d"/>
+ <rect x="510" y="80" width="190" height="250" rx="22" fill="#7d9ba0"/><rect x="500" y="60" width="210" height="35" rx="12" fill="#58787d"/>
+ <g fill="#f5f5f0" opacity=".9"><path d="M88 155h22v80H88zM61 181h76v22H61z"/><path d="M318 161l42 73h-84z"/><circle cx="605" cy="194" r="40" fill="none" stroke="#f5f5f0" stroke-width="15"/><path d="M586 191h38v14h-38z"/></g>
+</g>
+<text x="600" y="720" text-anchor="middle" fill="#77796f" font-family="Arial,sans-serif" font-size="17">Replace with the actual app interface or approved capstone visuals.</text>
+</svg>

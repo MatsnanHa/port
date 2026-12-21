@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Book analysis visual</title><desc id="desc">Minimal editorial illustration of an open book and handwritten notes.</desc>
+<rect width="1200" height="760" fill="#ebe9e1"/>
+<text x="78" y="100" fill="#71834b" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">ANALYSIS NOTES / READING</text>
+<g transform="translate(250 210)"><path d="M0 70Q165 25 330 80V390Q165 335 0 380Z" fill="#f8f7f1" stroke="#c9c9bc" stroke-width="3"/><path d="M330 80Q495 25 660 70V380Q495 335 330 390Z" fill="#f8f7f1" stroke="#c9c9bc" stroke-width="3"/><path d="M330 80V390" stroke="#c9c9bc" stroke-width="4"/>
+<g stroke="#c3c7b8" stroke-width="5" stroke-linecap="round"><path d="M48 130h210M48 170h210M48 210h185M48 250h210M48 290h160M380 130h210M380 170h190M380 210h210M380 250h175M380 290h210"/></g>
+<path d="M470 55l25-55 22 55" fill="none" stroke="#71834b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="600" y="690" text-anchor="middle" fill="#77796f" font-family="Arial,sans-serif" font-size="18">Ideas, themes, arguments, and observations.</text>
+</svg>

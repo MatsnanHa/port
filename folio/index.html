@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f0">
+  <meta name="description" content="Matsnan Haqqi — ERP, business process analysis, data and machine learning portfolio.">
+  <title>Matsnan Haqqi — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Back to home">MH<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="admin/" class="nav-admin">CMS Login <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-kicker"><span class="status-dot"></span><span id="availabilityText">Open to meaningful opportunities</span></div>
+        <div class="hero-main">
+          <div class="hero-copy">
+            <p class="eyebrow">PORTFOLIO <span class="eyebrow-year">2026</span></p>
+            <h1 id="heroName">Matsnan<br>Haqqi<span class="hero-period">.</span></h1>
+            <div class="hero-role-wrap">
+              <p class="hero-role" id="heroRole">ERP &amp; Business Process Analyst</p>
+              <p class="hero-location" id="heroLocation">Indonesia</p>
+            </div>
+          </div>
+          <div class="hero-intro">
+            <span class="section-index">01 / INTRODUCTION</span>
+            <p class="intro-lead" id="heroIntro">I work at the intersection of enterprise systems, business processes, and data-driven problem solving.</p>
+            <p class="intro-support" id="heroAbout">Explore selected work across ERP implementation, SAP S/4HANA rollout support, machine learning, research, and creative collaboration.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#projects">Explore projects <span>↘</span></a>
+              <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottomline">
+          <span>INFORMATION SYSTEMS</span>
+          <span>ERP / DATA / ANALYSIS</span>
+          <span class="scroll-cue">SCROLL TO EXPLORE ↓</span>
+        </div>
+      </section>
+
+      <section class="about-strip section" aria-label="Profile summary">
+        <div class="about-label"><span class="section-index">A LITTLE ABOUT ME</span><span class="tiny-mark">✳</span></div>
+        <div class="about-text">
+          <p>Curious about how people, processes, and technology work together. I enjoy turning business needs into clear workflows, useful documentation, and practical digital solutions.</p>
+        </div>
+        <div class="focus-list" id="focusList">
+          <span>Business analysis</span><span>ERP delivery</span><span>Data &amp; ML</span><span>Documentation</span>
+        </div>
+      </section>
+
+      <section class="projects-section section" id="projects">
+        <div class="section-heading">
+          <div>
+            <span class="section-index">02 / SELECTED WORK</span>
+            <h2>Projects &amp;<br><em>experiences.</em></h2>
+          </div>
+          <p class="heading-note">A selection of projects, research, and experiences that shaped the way I understand problems and build solutions.</p>
+        </div>
+
+        <div class="project-toolbar">
+          <div class="filter-label">FILTER BY</div>
+          <div class="filter-list" id="projectFilters" role="group" aria-label="Filter projects">
+            <button class="filter-button active" data-filter="all" aria-pressed="true">All work <span>08</span></button>
+            <button class="filter-button" data-filter="ERP" aria-pressed="false">ERP</button>
+            <button class="filter-button" data-filter="Data & ML" aria-pressed="false">Data &amp; ML</button>
+            <button class="filter-button" data-filter="Analysis" aria-pressed="false">Analysis</button>
+            <button class="filter-button" data-filter="Creative" aria-pressed="false">Creative</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid" aria-live="polite">
+          <div class="loading-state">Loading selected work…</div>
+        </div>
+        <p class="cms-hint"><span>✳</span> More projects and details can be added from the portfolio CMS.</p>
+      </section>
+
+      <section class="approach-section section">
+        <div class="approach-side">
+          <span class="section-index">03 / HOW I WORK</span>
+          <h2>Understand.<br>Structure.<br><em>Improve.</em></h2>
+        </div>
+        <div class="approach-content">
+          <p class="approach-lead">Good solutions start with understanding the real problem.</p>
+          <div class="approach-steps">
+            <article><span>01</span><div><h3>Understand the context</h3><p>Listen to users, map the current process, and identify the gap between needs and existing workflows.</p></div></article>
+            <article><span>02</span><div><h3>Make complexity clear</h3><p>Translate findings into process flows, functional documentation, requirements, and test scenarios.</p></div></article>
+            <article><span>03</span><div><h3>Deliver with people</h3><p>Collaborate across functions, support testing and adoption, and keep learning from feedback.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="contact-topline"><span class="section-index">04 / CONTACT</span><span class="contact-asterisk">✳</span></div>
+        <div class="contact-layout">
+          <div>
+            <h2>Have a project<br>in <em>mind?</em></h2>
+            <p class="contact-copy">I’m always interested in conversations about ERP, business analysis, data, and opportunities to create useful things together.</p>
+          </div>
+          <div class="contact-details">
+            <div class="contact-item"><span>EMAIL</span><a id="contactEmail" href="mailto:your.email@example.com">your.email@example.com <b>↗</b></a></div>
+            <div class="contact-item"><span>PHONE / WHATSAPP</span><a id="contactPhone" href="tel:+6280000000000">+62 8XX-XXXX-XXXX <b>↗</b></a></div>
+            <div class="contact-item" id="socialContact" hidden><span>ELSEWHERE</span><a id="contactLinkedin" href="#" target="_blank" rel="noopener">LinkedIn <b>↗</b></a></div>
+          </div>
+        </div>
+        <footer class="site-footer">
+          <a class="brand footer-brand" href="#home">MH<span>.</span></a>
+          <span>Designed with curiosity &amp; purpose.</span>
+          <span>© <span id="currentYear">2026</span> Matsnan Haqqi</span>
+          <a href="#home" class="back-top">BACK TO TOP ↑</a>
+        </footer>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

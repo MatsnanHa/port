@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Theatre production placeholder</title><desc id="desc">Abstract theatre stage with curtains and spotlight.</desc>
+<rect width="1200" height="760" fill="#e7e7df"/>
+<text x="78" y="100" fill="#71834b" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">CREATIVE COLLABORATION / THEATRE</text>
+<path d="M230 180Q340 320 260 630H940Q860 320 970 180Q850 245 760 175Q600 250 440 175Q330 240 230 180Z" fill="#89966b"/>
+<path d="M335 220Q430 310 380 590H820Q770 310 865 220Q760 280 700 230Q600 295 500 230Q430 280 335 220Z" fill="#f5f5f0"/>
+<path d="M600 245L475 560h250z" fill="#d8d4bb" opacity=".8"/><ellipse cx="600" cy="575" rx="210" ry="25" fill="#c5c7b9"/>
+<text x="600" y="690" text-anchor="middle" fill="#20221e" font-family="Arial,sans-serif" font-size="30" font-weight="700">ON STAGE, TOGETHER.</text>
+</svg>

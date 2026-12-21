@@ -1,0 +1,150 @@
+{
+  "projects": [
+    {
+      "id": "odoo-erp-business-analysis",
+      "category": "ERP",
+      "year": "2025",
+      "title": "Odoo ERP Implementation",
+      "subtitle": "Business Analysis · Functional Documentation · UAT",
+      "description": "Analyzed business requirements and multi-company workflows across ERP implementation projects. This portfolio example is anonymized and presents a high-level process rather than confidential client documentation.",
+      "image": "assets/images/odoo-intercompany-flow.svg",
+      "imageAlt": "An anonymized flowchart of an Odoo intercompany transfer process",
+      "highlights": [
+        "Analyzed user requirements and business processes for two Odoo ERP implementation projects.",
+        "Prepared Functional Specification Documents, Business Process Flows, requirement lists, and user manuals.",
+        "Supported functional testing and User Acceptance Testing (UAT).",
+        "Documented an intercompany workflow where validating a stock transfer triggered automatic bill/invoice creation."
+      ],
+      "externalUrl": "",
+      "externalLabel": "View case study",
+      "linkPlaceholder": "Anonymized process flow shown above"
+    },
+    {
+      "id": "sap-s4hana-rollout",
+      "category": "ERP",
+      "year": "2026",
+      "title": "SAP S/4HANA Rollout Support",
+      "subtitle": "TDMS Migration · Data Validation · User Enablement",
+      "description": "Supported the transition from TDMS to SAP S/4HANA for Toyota Sales Operation's Vehicle, Service, and Parts (VSP) business processes, including rollout and post-Go-Live activities.",
+      "image": "assets/images/sap-rollout-placeholder.svg",
+      "imageAlt": "Placeholder for an approved SAP S/4HANA rollout photograph",
+      "highlights": [
+        "Supported migration validation and reconciliation activities across a network of more than 140 dealership branches.",
+        "Provided rollout support at locations including Probolinggo, Sekayu–Palembang, Bandung, and Salemba / West Jakarta.",
+        "Prepared and delivered training materials to more than 100 end users before Go-Live.",
+        "Resolved 20 issues independently and escalated 12 technical issues to the relevant technical consultant."
+      ],
+      "externalUrl": "",
+      "externalLabel": "View rollout documentation",
+      "linkPlaceholder": "Replace the visual with an approved rollout photo"
+    },
+    {
+      "id": "bangkit-ecosortbin",
+      "category": "Data & ML",
+      "year": "2024",
+      "title": "EcoSortBin — Bangkit Capstone",
+      "subtitle": "Machine Learning · Project Coordination · Team Collaboration",
+      "description": "A multidisciplinary capstone project exploring a machine-learning application for waste classification. Served as Project Manager for a seven-member team across mobile, cloud, and machine-learning workstreams.",
+      "image": "assets/images/ecosortbin-placeholder.svg",
+      "imageAlt": "EcoSortBin waste classification capstone project illustration",
+      "highlights": [
+        "Coordinated a seven-member team: two mobile developers, two cloud engineers, and three machine-learning contributors.",
+        "Helped coordinate project activities, cross-functional communication, and delivery milestones.",
+        "Related academic work includes a first-author paper on CNN-based waste-type identification in a Sinta 4 journal."
+      ],
+      "externalUrl": "",
+      "externalLabel": "View capstone / publication",
+      "linkPlaceholder": "Add the capstone repository or publication URL"
+    },
+    {
+      "id": "xgboost-thesis",
+      "category": "Data & ML",
+      "year": "2025",
+      "title": "XGBoost Hyperparameter Tuning for Diabetes Prediction",
+      "subtitle": "Undergraduate Thesis · Python · Flask · Machine Learning",
+      "description": "An academic machine-learning study using the BRFSS 2015 dataset to examine whether hyperparameter tuning can improve an XGBoost classification model. The prototype is for research and learning, not medical diagnosis.",
+      "image": "assets/images/thesis-placeholder.svg",
+      "imageAlt": "Machine learning model and evaluation illustration for the XGBoost thesis",
+      "highlights": [
+        "Prepared and cleaned the dataset, resulting in 69,057 records after duplicate removal.",
+        "Used an 80/20 stratified train-test split and RandomizedSearchCV for hyperparameter tuning.",
+        "Compared baseline and tuned XGBoost model performance; the tuned experiment reached approximately 74.4% accuracy on the held-out data.",
+        "Built a Flask-based web prototype to demonstrate the trained model."
+      ],
+      "externalUrl": "",
+      "externalLabel": "View thesis / source code",
+      "linkPlaceholder": "Add the thesis document or project repository"
+    },
+    {
+      "id": "book-analysis",
+      "category": "Analysis",
+      "year": "Ongoing",
+      "title": "Book Notes & Critical Reading",
+      "subtitle": "Ideas · Themes · Argument Structure",
+      "description": "A developing collection of written reflections on books, focusing on central arguments, themes, evidence, structure, and the ideas that remain relevant beyond the final page.",
+      "image": "assets/images/analysis-placeholder.svg",
+      "imageAlt": "Editorial illustration representing book analysis and critical reading",
+      "highlights": [
+        "Identify the author's central argument, supporting ideas, and underlying assumptions.",
+        "Connect themes and observations to broader social, technological, or professional contexts.",
+        "Publish selected essays and reading notes on a dedicated writing website."
+      ],
+      "externalUrl": "",
+      "externalLabel": "Read book notes",
+      "linkPlaceholder": "Writing website — coming soon"
+    },
+    {
+      "id": "film-analysis",
+      "category": "Analysis",
+      "year": "Ongoing",
+      "title": "Film & Story Analysis",
+      "subtitle": "Narrative · Character · Visual Storytelling",
+      "description": "A space for film essays that explore narrative structure, character motivation, themes, visual choices, and how a story communicates meaning to its audience.",
+      "image": "assets/images/film-placeholder.svg",
+      "imageAlt": "Editorial illustration representing film analysis",
+      "highlights": [
+        "Examine character development, conflict, pacing, and narrative perspective.",
+        "Explore recurring themes, symbolism, and the relationship between image and story.",
+        "Build a linked archive of film essays and reviews."
+      ],
+      "externalUrl": "",
+      "externalLabel": "Read film essays",
+      "linkPlaceholder": "Writing website — coming soon"
+    },
+    {
+      "id": "content-creator-model",
+      "category": "Creative",
+      "year": "Add year",
+      "title": "Content Creator Collaboration",
+      "subtitle": "Modeling · Visual Communication · Collaboration",
+      "description": "Experience as a model for content creator productions. This section can be expanded with the creator or project name, campaign concept, role, and approved behind-the-scenes or final photographs.",
+      "image": "assets/images/creative-placeholder.svg",
+      "imageAlt": "Placeholder for an approved content creator collaboration photograph",
+      "highlights": [
+        "Contributed as a model in creator-led content production.",
+        "Add the project brief, production year, and published content link when available."
+      ],
+      "externalUrl": "",
+      "externalLabel": "View published content",
+      "linkPlaceholder": "Add an approved photo or published content link"
+    },
+    {
+      "id": "theatre-production",
+      "category": "Creative",
+      "year": "Add year",
+      "title": "Theatre Production Experience",
+      "subtitle": "Performing Arts · Production Collaboration",
+      "description": "Experience connected to theatre production and creative collaboration. Add the production title, exact role, production team, and approved documentation to make this entry more specific.",
+      "image": "assets/images/theatre-placeholder.svg",
+      "imageAlt": "Placeholder illustration for theatre production experience",
+      "highlights": [
+        "Include the theatre production title and your exact role.",
+        "Add rehearsal, performance, or production responsibilities where relevant.",
+        "Use only photographs and production materials that you have permission to publish."
+      ],
+      "externalUrl": "",
+      "externalLabel": "View production details",
+      "linkPlaceholder": "Add production title, role, and approved photos"
+    }
+  ]
+}

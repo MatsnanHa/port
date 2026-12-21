@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Creative collaboration placeholder</title><desc id="desc">Minimal abstract illustration of a studio light and portrait frame.</desc>
+<rect width="1200" height="760" fill="#eae8e1"/>
+<text x="78" y="100" fill="#71834b" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">CREATIVE COLLABORATION</text>
+<path d="M430 230h340l-62 225H492z" fill="#d7d7ca" stroke="#aeb3a4" stroke-width="3"/><path d="M600 455v135M540 590h120" stroke="#71834b" stroke-width="13" stroke-linecap="round"/><path d="M470 275h260" stroke="#f5f5f0" stroke-width="10"/>
+<ellipse cx="600" cy="340" rx="90" ry="90" fill="#f7f6ef" opacity=".85"/><path d="M600 250L455 560h290z" fill="#b8c88d" opacity=".28"/>
+<text x="600" y="665" text-anchor="middle" fill="#20221e" font-family="Arial,sans-serif" font-size="32" font-weight="700">MODELING &amp; THEATRE</text>
+<text x="600" y="705" text-anchor="middle" fill="#77796f" font-family="Arial,sans-serif" font-size="17">Replace this visual with approved project photography.</text>
+</svg>

@@ -1,0 +1,62 @@
+backend:
+  name: turbo-github
+  turbo_site_id: REPLACE_WITH_YOUR_DECAP_TURBO_SITE_ID
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+
+collections:
+  - name: "website"
+    label: "Website Content"
+    files:
+      - name: "profile"
+        label: "Home & Contact"
+        file: "content/profile.json"
+        format: "json"
+        fields:
+          - { label: "Full Name", name: "name", widget: "string" }
+          - { label: "Professional Title", name: "role", widget: "string" }
+          - { label: "Location", name: "location", widget: "string", required: false }
+          - { label: "Availability Text", name: "availability", widget: "string", required: false }
+          - { label: "Home Introduction", name: "intro", widget: "text" }
+          - { label: "About Paragraph", name: "about", widget: "text" }
+          - label: "Focus Areas"
+            name: "focusAreas"
+            widget: "list"
+            field: { label: "Focus Area", name: "focus", widget: "string" }
+          - { label: "Email Address", name: "email", widget: "string" }
+          - { label: "Phone / WhatsApp", name: "phone", widget: "string" }
+          - { label: "LinkedIn URL", name: "linkedin", widget: "string", required: false }
+
+      - name: "projects"
+        label: "Projects & Experiences"
+        file: "content/projects.json"
+        format: "json"
+        fields:
+          - label: "Project Entries"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.category}} — {{fields.title}} ({{fields.year}})"
+            collapsed: true
+            fields:
+              - { label: "Project ID", name: "id", widget: "string", hint: "Use a short unique ID, e.g. sap-rollout-2027." }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["ERP", "Data & ML", "Analysis", "Creative"]
+              - { label: "Year / Period", name: "year", widget: "string" }
+              - { label: "Project Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Cover Image", name: "image", widget: "image", required: false }
+              - { label: "Image Description (Alt Text)", name: "imageAlt", widget: "string", required: false }
+              - label: "Highlights"
+                name: "highlights"
+                widget: "list"
+                required: false
+                field: { label: "Highlight", name: "highlight", widget: "string" }
+              - { label: "External URL", name: "externalUrl", widget: "string", required: false }
+              - { label: "External Link Label", name: "externalLabel", widget: "string", required: false }
+              - { label: "Text When No Link Is Available", name: "linkPlaceholder", widget: "string", required: false }
