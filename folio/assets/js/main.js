@@ -5,7 +5,7 @@ const escapeHTML = (value = '') => String(value).replace(/[&<>"']/g, (char) => (
 const safeUrl = (value = '') => {
   const url = String(value).trim();
   if (!url) return '';
-  if (/^(https?:\/\/|mailto:|tel:|\/|assets\/)/i.test(url)) return url;
+  if (/^(https?:\/\/|mailto:|api.whatsapp.com/send?phone=:|\/|assets\/)/i.test(url)) return url;
   return '';
 };
 
@@ -72,7 +72,7 @@ function renderProfile(profile) {
     emailEl.innerHTML = `${escapeHTML(email)} <b>↗</b>`;
   }
 
-  const phone = String(profile.phone || '+62 8XX-XXXX-XXXX').trim();
+  const phone = String(profile.phone || '+6285326606615').trim();
   const phoneEl = document.querySelector('#contactPhone');
   if (phoneEl) {
     const digits = phone.replace(/[^\d+]/g, '');
