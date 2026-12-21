@@ -2,6 +2,7 @@ backend:
   name: turbo-github
   turbo_site_id: 74d7ab6d-5633-47c7-b8d7-bd92a3ea5bb6
   branch: main
+  site_url: https://anan.pages.dev
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
